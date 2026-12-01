@@ -4,27 +4,7 @@
 </div>
 
 <!-- ═════════════ ABOUT ═════════════ -->
-## `$ whoami`
 
-Hey! I'm **Priyanshu Kumar** 👋 — a programming enthusiast and aspiring software developer who loves turning ideas into real-world projects.
-
-- 🌐 **Interests:** Development, Computer Vision & AI
-- 🛠️ **Building:** Creative projects that solve real-world problems
-- 🧠 **Currently Learning:** Data Structures & Algorithms, software development, and new technologies
-- 🚀 **Goal:** Become a better developer by learning, building, and experimenting
-- 🤝 **Open to:** Collaborations, interesting projects, and learning opportunities
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Priyanshu Kumar"
-        self.username = "yiralcraft0"
-        self.interests = ["Web Dev", "App Dev", "Computer Vision"]
-        self.mindset = "Learn • Build • Improve"
-
-    def current_status(self):
-        return "Turning ideas into code 🚀"
-```
 
 <!-- ═════════════ PROFILE CARD ═════════════ -->
 <div align="center">
